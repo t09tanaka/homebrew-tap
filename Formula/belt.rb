@@ -5,28 +5,28 @@
 class Belt < Formula
   desc "Distribute CI and heavy commands across your own machines"
   homepage "https://github.com/t09tanaka/belt-ci"
-  version "0.7.3"
+  version "0.7.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/t09tanaka/belt-ci/releases/download/v0.7.3/belt-v0.7.3-aarch64-apple-darwin.tar.gz"
-      sha256 "63ce073caff6b82a4be9746b5e6a1daab50ccdd944e07fc374ddb4fe7a829994"
+      url "https://github.com/t09tanaka/belt-ci/releases/download/v0.7.4/belt-v0.7.4-aarch64-apple-darwin.tar.gz"
+      sha256 "b413478d7f8bddd9231839c578fda71ec7b27ad3869e30a00183fec59b5fde61"
     end
     on_intel do
-      url "https://github.com/t09tanaka/belt-ci/releases/download/v0.7.3/belt-v0.7.3-x86_64-apple-darwin.tar.gz"
-      sha256 "03611c5177b6665d369d9147cedb2fb490dccb5ff3756204eb5b35f3fefacc80"
+      url "https://github.com/t09tanaka/belt-ci/releases/download/v0.7.4/belt-v0.7.4-x86_64-apple-darwin.tar.gz"
+      sha256 "b9ed2a9099a4597917611a2dd2f1cc6350b65224d369ad379eada5f589eae40e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/t09tanaka/belt-ci/releases/download/v0.7.3/belt-v0.7.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8840a8e6f6c73ef0c45e1a3ea183cbb414b50ae3ce19ce539b3d44af063981c4"
+      url "https://github.com/t09tanaka/belt-ci/releases/download/v0.7.4/belt-v0.7.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3b00531e3d99b46930d8f10a717d01fa32aec0adeacff0d15afd6f3000ad6d91"
     end
     on_intel do
-      url "https://github.com/t09tanaka/belt-ci/releases/download/v0.7.3/belt-v0.7.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fc371bd3e9078755f056acb221acbaed56fe4c886ee8e47af29290ef6fefa87c"
+      url "https://github.com/t09tanaka/belt-ci/releases/download/v0.7.4/belt-v0.7.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "436aa4480ab36e71002f1cfe61491a7a348415a8dac1a5c66cfa5a085ccb2df0"
     end
   end
 
